@@ -41,11 +41,11 @@ variable "volume_size" {
 }
 
 variable "username" {
-  default    = "devops"
+  default    = ""
 }
 
 variable "password" {
-  default    = "Surn0i@321"
+  default    = ""
 }
 
 variable "script_file" {
